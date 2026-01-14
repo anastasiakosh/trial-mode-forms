@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Portfolio | Exam Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#registration">Sign Up</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="accessible-toggle">Accessibility Mode</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section" id="hero">
+            <div class="content-box">
+                <h1>Anastasiia Kosheleva</h1>
+                <p class="subtitle">Fullstack Developer & AI Enthusiast</p>
+                <p>Welcome to my professional portfolio and exam project.</p>
+            </div>
+        </section>
+
+        <section class="page-section" id="registration">
+            <div class="content-box">
+                <h2>Create Account</h2>
+                <form id="regForm">
+                    <input type="text" id="regLogin" placeholder="Username" required>
+                    <input type="email" id="regEmail" placeholder="Email Address" required>
+                    <input type="password" id="regPassword" placeholder="Password" required>
+                    <button type="submit">Register</button>
+                    <p id="reg-error" class="error-text"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="page-section" id="contact">
+            <div class="content-box">
+                <h2>Contact Me</h2>
+                <form id="contactForm">
+                    <input type="email" id="emailInput" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="4" required></textarea>
+                    <button type="submit">Send Message</button>
+                    <p id="error-message" class="error-text"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-icon">✅</div>
+            <h2>Success!</h2>
+            <p>Your registration was successful. Welcome aboard!</p>
+            <button id="modal-close-btn">Great!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
